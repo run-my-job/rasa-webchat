@@ -4,7 +4,7 @@ on: push
 
 jobs:
   unit-tests:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     # if: contains(github.event.head_commit.modified, 'api/')
     steps:
       - uses: actions/checkout@v2
